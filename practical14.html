@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Food Menu</title>
+
+<style>
+body {
+    font-family: Arial;
+    background-color: lightyellow;
+    text-align: center;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.item {
+    background-color: white;
+    width: 200px;
+    padding: 15px;
+    border: 2px solid brown;
+    border-radius: 10px;
+}
+
+.item img {
+    width: 100%;
+    height: 120px;
+}
+
+@media(max-width: 600px) {
+    .menu {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Our Food Menu</h1>
+
+<div class="menu">
+
+    <div class="item">
+        <img src="Momos.jpg.jpeg" alt="Momos">
+
+        <h2>Momos</h2>
+        <p>Price: Rs. 200</p>
+    </div>
+
+    <div class="item">
+        <img src="wrap.jpg.jpeg" alt="Burger">
+        <h2>Wrap</h2>
+        <p>Price: Rs. 100</p>
+    </div>
+
+    <div class="item">
+        <img src="cheesecake.jpg.jpeg" alt="Pasta">
+        <h2>Cheesecake</h2>
+        <p>Price: Rs. 150</p>
+    </div>
+
+</div>
+
+</body>
+</html>

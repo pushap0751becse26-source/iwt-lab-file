@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Accessible Student Portal</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #eee;
+}
+
+header, footer {
+    background: #243b64;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #456ca5;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    margin: 12px;
+}
+
+a:focus, button:focus, input:focus, textarea:focus {
+    outline: 3px solid orange;
+}
+
+main { padding: 15px; }
+
+section {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>College Student Portal</h1>
+    <p>Welcome to Student Dashboard</p>
+</header>
+
+<nav aria-label="Main Navigation">
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="home">
+    <h2>Dashboard</h2>
+    <img src="WhatsApp Image 2026-12-04 at 6.39.19 PM.jpeg" alt="College building" width="150">
+    <p>Welcome to your student portal!</p>
+    <button type="button">View Profile</button>
+</section>
+
+<section id="courses">
+    <h2>My Courses</h2>
+    <ul>
+        <li>Mathematics</li>
+        <li>Fundamentals of Computer Science</li>
+        <li>Web Development</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Feedback Form</h2>
+
+    <form>
+        <label for="name">Student Name:</label><br>
+        <input type="text" id="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" required><br><br>
+
+        <label for="feedback">Your Feedback:</label><br>
+        <textarea id="feedback" required></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p role="status">Thank you for visiting our portal!</p>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 College Student Portal</p>
+</footer>
+
+</body>
+</html>

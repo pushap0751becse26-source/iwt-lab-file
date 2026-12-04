@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Webpage</title>
+
+<style>
+body {
+    font-family: Arial;
+    background-color: lightyellow;
+    text-align: center;
+}
+
+h1 {
+    color: navy;
+}
+
+/* Pseudo-element */
+h1::before {
+    content: "★ ";
+    color: orange;
+}
+
+h1::after {
+    content: " ★";
+    color: orange;
+}
+
+p::before {
+    content: "Welcome! ";
+    color: green;
+}
+
+button {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+/* Pseudo-class */
+button:hover {
+    background-color: green;
+}
+
+input:focus {
+    background-color: lightblue;
+    outline: 2px solid blue;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Student Portal</h1>
+
+<p>Welcome to our college website.</p>
+
+<input type="text" placeholder="Enter your name">
+<br><br>
+
+<button>Submit</button>
+
+</body>
+</html>

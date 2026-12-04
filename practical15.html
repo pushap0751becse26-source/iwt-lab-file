@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>News Portal</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #eee;
+}
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 2vh;
+}
+nav {
+    background-color: steelblue;
+    padding: 1em;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 1em;
+    text-decoration: none;
+}
+.container {
+    display: flex;
+    gap: 2%;
+    padding: 2%;
+}
+.news {
+    background-color: white;
+    padding: 2%;
+    width: 50%;
+    min-height: 30vh;
+}
+
+h2 {
+    font-size: 2vw;
+}
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .news {
+        width: 96%;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 6vw;
+    }
+
+    .news {
+        width: 92%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Daily News Portal</h1>
+    <p>Your Daily News Updates</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Sports</a>
+    <a href="#">Technology</a>
+    <a href="#">Education</a>
+</nav>
+
+<div class="container">
+
+    <div class="news">
+        <h2>Technology News</h2>
+        <p>Latest updates about technology and innovation.</p>
+    </div>
+
+    <div class="news">
+        <h2>Sports News</h2>
+        <p>Get the latest sports news and updates.</p>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Animated Product Website</title>
+
+<style>
+body {
+    font-family: Arial;
+    background-color: lightyellow;
+    text-align: center;
+}
+
+h1 {
+    color: navy;
+    animation: move 2s infinite alternate;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    margin: 50px auto;
+    border: 2px solid gray;
+    border-radius: 10px;
+    transition: transform 0.5s;
+}
+
+img {
+    width: 150px;
+    transition: transform 0.5s;
+}
+
+button {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+    border: none;
+    transition: 0.5s;
+}
+
+@keyframes move {
+    from { transform: translateX(-30px); }
+    to { transform: translateX(30px); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Our Products</h1>
+
+<div class="card">
+
+    <img src="WhatsApp Image 2026-12-04 at 6.41.07 PM.jpeg" alt="Sports Shoes">
+
+    <h2>Sports Shoes</h2>
+
+    <p>Comfortable shoes for everyday use.</p>
+
+    <h3>Price: Rs. 1499</h3>
+
+    <button>Buy Now</button>
+
+</div>
+
+</body>
+</html>
