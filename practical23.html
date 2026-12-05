@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event</title>
+    <link rel="stylesheet" href="practical23.css">
+</head>
+<body>
+
+<header>
+    <h1>Annual College Fest</h1>
+    <p>Join us for fun, music and activities!</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#events">Events</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+    <section id="home">
+        <h2>Welcome to College Fest</h2>
+        <img src="event.jpg" alt="Students celebrating college fest">
+        <p>Enjoy exciting activities, competitions and performances.</p>
+    </section>
+
+    <section id="events">
+        <h2>Our Events</h2>
+        <img src="dance.jpg" alt="Students performing dance">
+        <img src="music.jpg" alt="Students performing music">
+        <p>Join our dance and music competitions.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: event@college.com</p>
+    </section>
+</main>
+
+<footer>
+    <p>College Fest 2026</p>
+</footer>
+
+</body>
+</html>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+header, footer {
+    background-color: navy;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    background-color: steelblue;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 20px;
+}
+
+img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    margin: 10px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+}
